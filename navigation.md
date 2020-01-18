@@ -1,6 +1,6 @@
 # My Wiki
 
 
-[Home](home.md)
-[Aboout](about.md)
-[Personal](./personal.md)
+[Home](home)
+[Aboout](about)
+[Personal](personal)
