@@ -3,7 +3,7 @@
 ## Let's see what else we can do
 
 
-[Personal](Personal.md)
+[Personal](personal)
 
 1. test
 2. Nah?
