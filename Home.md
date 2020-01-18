@@ -3,5 +3,5 @@
 ## Let's see what else we can do
 
 
-[Personal](./Personal.md)
+[Personal](Personal)
 
