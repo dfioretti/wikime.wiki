@@ -4,3 +4,6 @@
 #### [Personal](personal)
 #### [About](about)
 
+* [Home](home)
+* [Personal](personal)
+
