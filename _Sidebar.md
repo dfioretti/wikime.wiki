@@ -2,5 +2,5 @@
 
 ###### [Home](home)
 ###### [Personal](personal)
-3. [About](about)
+###### [About](about)
 
